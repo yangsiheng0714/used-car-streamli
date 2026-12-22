@@ -1,0 +1,9 @@
+{
+  "overview": true,
+  "combined_search_filters": true,
+  "empty_or_low_price_search": true,
+  "estimate_matches_saved_model": true,
+  "recommendation_five_unique_excluding_query": true,
+  "recommendation_matches_notebook_ids": true,
+  "recommendation_matches_notebook_distances": true
+}

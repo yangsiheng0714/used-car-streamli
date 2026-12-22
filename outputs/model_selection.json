@@ -1,0 +1,1 @@
+{"feature_columns": ["car_age", "odometer", "manufacturer", "condition", "fuel", "transmission"]}
